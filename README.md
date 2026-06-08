@@ -131,6 +131,7 @@ Grasping:
 * [moveit_simple_grasps](http://wiki.ros.org/moveit_simple_grasps) - a basic grasp generator for simple objects such as blocks or cylinders
 
 ## 12.Machine_Learning
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments in robotics ML pipelines. MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 * [openai_ros](http://wiki.ros.org/openai_ros) - a common structure for organizing everything you need to create your robot training from zero, requiring very little implementation
 * [tensorflow_ros_cpp](http://wiki.ros.org/tensorflow_ros_cpp) - catkin-friendly C++ bindings for the tensorflow package
 * [Tensorflow Object Detector with ROS](https://github.com/osrf/tensorflow_object_detector) - Tensorflow Object Detector with ROS
