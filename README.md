@@ -58,6 +58,9 @@ Books：
 * [Probabilistic Robotics (Intelligent Robotics and Autonomous Agents series)](http://www.amazon.com/Probabilistic-Robotics-Intelligent-Autonomous-Agents/dp/0262201623/), by Sebastian Thrun, Wolfram Burgard, Dieter Fox
 * [Robotics, Vision and Control: Fundamental Algorithms In MATLAB](https://www.amazon.com/Robotics-Vision-Control-Fundamental-Algorithms/dp/3319544128), by Peter Corke
 
+Resource directories:
+* [Botstest](https://botstest.com/) - Robot model profiles, robotics development resources, datasets, and learning roadmaps.
+
 ## 4.Robots
 * [ROS Robots](https://robots.ros.org/) - showcase robots using ROS
 
